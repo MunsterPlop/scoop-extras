@@ -1,12 +1,12 @@
 {
-    "version": "1.36.4",
+    "version": "1.38.0",
     "description": "A cross-platform libre handwritten notes app.",
     "homepage": "https://github.com/adil192/saber",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/adil192/saber/releases/download/v1.36.4/SaberInstaller_v1.36.4.exe",
-            "hash": "ec56d1e6a8b5183c8f1aad6a3b5fe15cf7ff41ce146b8216939d5ace6b247acc"
+            "url": "https://github.com/adil192/saber/releases/download/v1.38.0/SaberInstaller_v1.38.0.exe",
+            "hash": "d15000d040f585c967821deaea4701879923edae191bd0a9a8e6a18ed753492a"
         }
     },
     "innosetup": true,
